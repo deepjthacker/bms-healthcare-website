@@ -16,7 +16,7 @@
 .product-visuals figcaption{font-size:8px;letter-spacing:.1em;font-weight:800;color:#8998a9}
 .product h3{margin-top:10px}
 .product{min-height:390px}
-.foot .brandlogo{filter:brightness(0) invert(1);opacity:.96}
+.foot .brandlogo{filter:none;opacity:1;background:#fff;border-radius:4px;padding:4px}
 @media(max-width:640px){.brandlogo{width:190px;max-width:58vw;max-height:46px}.hero-products{height:300px}.hero-box-one{height:210px;left:0}.hero-box-two{height:245px;left:28%}.hero-box-three{height:195px;right:0}.product{min-height:360px}.product-visuals{min-height:165px}.product-visuals figure{height:160px}.product-visuals img{height:135px}}
 
 
@@ -56,3 +56,12 @@ h1,h2,h3,.hero h1,.section h2,.innovation h2,.faq h2,.contact h2,.screen b,.prod
 .product{border-color:var(--bms-silver)}
 .product:before{height:4px}
 .filters button{font-family:'Inter',sans-serif}
+
+
+/* Accessibility and responsive interaction refinements */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:var(--bms-navy);padding:12px 16px;border:2px solid var(--bms-cyan);border-radius:4px;font-weight:700}
+.skip-link:focus{top:10px}
+:focus-visible{outline:3px solid #16a9c0;outline-offset:3px}
+button,a{-webkit-tap-highlight-color:transparent}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(max-width:640px){.links{max-height:calc(100vh - 68px);overflow-y:auto}.toggle{min-width:44px;min-height:44px;display:grid;place-items:center}}
