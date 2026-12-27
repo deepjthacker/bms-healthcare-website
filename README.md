@@ -2,10 +2,11 @@
 
 Responsive company website for BMS Healthcare — Better Medical Solutions.
 
-Stack: React 18, Vite, Lucide icons and CSS.
+Stack: React 18, TypeScript, Vite, Lucide icons and CSS.
 
 Run locally: npm install, then npm run dev.
-Production build: npm run build.
+Type-check: npm run typecheck.
+Production build (includes type-check): npm run build.
 
 Before launch:
 - Verify product compositions, strengths, approvals, pack claims and availability against approved records.
