@@ -15,7 +15,7 @@ import moxnetCarton from '../Graphics/MOXNET CV 625 02.png';
 import moxnetStrip from '../Graphics/MOXNET CV 625 TAB.png';
 const products=[
 {name:'ASSIST MR',form:'Tablet',composition:'Aceclofenac 100 mg + Chlorzoxazone 250 mg + Paracetamol 325 mg',category:'Pain & Muscle Relief',tone:'violet',carton:assistMrCarton,strip:assistMrStrip},
-{name:'ASSIST SP',form:'Tablet',composition:'Aceclofenac 100 mg + Paracetamol 325 mg + Serratiopeptidase 15 mg',category:'Pain & Muscle Relief',tone:'violet',carton:assistSpCarton,strip:assistSpStrip},
+{name:'ASSIST SP',form:'Tablet',composition:'Aceclofenac 100 mg + Paracetamol 325 mg + Serratiopeptidase 15 mg',category:'Pain & Muscle Relief',tone:'crimson',carton:assistSpCarton,strip:assistSpStrip},
 {name:'RABEON 20',form:'Tablet',composition:'Rabeprazole 20 mg',category:'Gastro Care',tone:'teal',carton:rabeon20Carton,strip:rabeon20Strip},
 {name:'RABEON DSR',form:'Capsule',composition:'Rabeprazole 20 mg + Domperidone 30 mg',category:'Gastro Care',tone:'teal',carton:rabeonDsrCarton,strip:rabeonDsrStrip},
 {name:'MOXNET CV 625',form:'Tablet',composition:'Amoxycillin 500 mg + Clavulanic Acid 125 mg',category:'Anti-Infective',tone:'amber',carton:moxnetCarton,strip:moxnetStrip}
