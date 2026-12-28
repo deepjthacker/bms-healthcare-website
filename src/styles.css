@@ -371,3 +371,10 @@ footer{background:#071c33}
 .contact-call-button{display:inline-flex;align-items:center;gap:10px}
 .contact-call-button img{width:24px;height:24px;object-fit:contain;padding:2px;border-radius:6px;background:#fff}
 @media(max-width:640px){.contact-method-icon{width:28px;height:28px;flex-basis:28px}}
+
+
+/* Product-specific scientific visual replaces the empty artwork placeholder */
+.product-focus-art{position:absolute;right:10px;bottom:31px;width:72px;height:72px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:1px solid color-mix(in srgb,var(--tone) 38%,white);border-radius:12px;background:linear-gradient(145deg,#ffffff 0%,var(--tint) 100%);color:var(--tone);box-shadow:0 7px 18px #17395116,inset 0 1px 0 #fff}
+.product-focus-art svg{width:30px;height:30px;stroke-width:1.55}
+.product-focus-art span{font-size:7px;line-height:1;letter-spacing:.13em;font-weight:800;color:var(--tone)}
+@media(max-width:640px){.product-focus-art{right:8px;bottom:29px;width:62px;height:62px;border-radius:10px}.product-focus-art svg{width:25px;height:25px}}
