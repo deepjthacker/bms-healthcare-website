@@ -622,3 +622,34 @@ footer{background:#071c33}
     padding:1px;
   }
 }
+
+/* Product card visual scale and cohesive brand-gradient treatment */
+.product-visuals .product-carton-stage{
+  height:244px;
+  background:linear-gradient(145deg,#edf6fb 0%,#dcebf5 48%,#c8e4ee 100%);
+}
+.product-carton-stage>img{
+  height:200px;
+  background:linear-gradient(145deg,#edf6fb 0%,#dcebf5 48%,#c8e4ee 100%);
+}
+.product-carton-stage .product-pack-meta,
+.product-carton-stage .product-focus-art{
+  width:68px;
+  height:68px;
+  min-width:68px;
+  max-width:68px;
+}
+.product-carton-stage .product-pack-meta{top:10px;}
+.product-carton-stage .product-focus-art{bottom:34px;}
+@media(max-width:640px){
+  .product-visuals .product-carton-stage{height:220px;}
+  .product-carton-stage>img{height:180px;}
+  .product-carton-stage .product-pack-meta,
+  .product-carton-stage .product-focus-art{
+    width:56px;
+    height:56px;
+    min-width:56px;
+    max-width:56px;
+  }
+  .product-carton-stage .product-focus-art{bottom:31px;}
+}
