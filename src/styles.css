@@ -400,3 +400,50 @@ footer{background:#071c33}
   }
   .product-focus-art img{padding:2px}
 }
+
+
+/* Keep therapeutic and dosage-form badges exactly matched */
+.product-focus-art,
+.product-carton-stage .product-pack-meta{
+  width:54px;
+  height:54px;
+  box-sizing:border-box;
+  border-radius:10px;
+}
+.product-carton-stage .product-pack-meta{
+  min-width:54px;
+  max-width:54px;
+  padding:3px;
+  gap:2px;
+}
+.product-carton-stage .product-pack-icon{
+  width:24px;
+  height:24px;
+  flex:0 0 24px;
+  padding:2px;
+  border-radius:6px;
+}
+.product-carton-stage .product-pack-meta b{font-size:8px;line-height:1}
+.product-carton-stage .product-pack-meta small{font-size:6px;line-height:1}
+@media(max-width:640px){
+  .product-focus-art,
+  .product-carton-stage .product-pack-meta{
+    width:46px;
+    height:46px;
+    border-radius:9px;
+  }
+  .product-carton-stage .product-pack-meta{
+    min-width:46px;
+    max-width:46px;
+    padding:2px;
+    gap:1px;
+  }
+  .product-carton-stage .product-pack-icon{
+    width:20px;
+    height:20px;
+    flex-basis:20px;
+    padding:2px;
+  }
+  .product-carton-stage .product-pack-meta b{font-size:7px}
+  .product-carton-stage .product-pack-meta small{font-size:5.5px}
+}
