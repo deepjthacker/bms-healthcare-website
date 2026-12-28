@@ -691,3 +691,39 @@ footer{background:#071c33}
     min-height:25px;
   }
 }
+
+
+/* Final product badge refinement: transparent therapeutic artwork and larger dosage icons */
+.product-carton-stage .product-focus-art{
+  background:transparent!important;
+  border-color:transparent!important;
+  box-shadow:none!important;
+}
+.product-carton-stage .product-focus-art img{
+  background:transparent!important;
+  border-color:transparent!important;
+  border-radius:0!important;
+  filter:drop-shadow(0 2px 3px #17395120) saturate(1.08);
+}
+.product-carton-stage .product-pack-meta .product-pack-icon{
+  flex:0 0 34px;
+  width:34px;
+  height:34px;
+  min-width:34px;
+  min-height:34px;
+  padding:1px;
+  background:transparent;
+}
+.product-carton-stage .product-pack-meta .product-pack-icon img{
+  padding:0!important;
+  background:transparent!important;
+}
+@media(max-width:640px){
+  .product-carton-stage .product-pack-meta .product-pack-icon{
+    flex-basis:30px;
+    width:30px;
+    height:30px;
+    min-width:30px;
+    min-height:30px;
+  }
+}
