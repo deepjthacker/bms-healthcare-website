@@ -364,3 +364,10 @@ footer{background:#071c33}
  .product-pack-meta{top:8px;right:8px;min-width:51px;padding:6px 5px}
  .product-pack-icon{width:30px;height:30px}
 }
+
+
+/* Contact panel: use the supplied BMS contact artwork consistently */
+.contact-method-icon{width:30px;height:30px;flex:0 0 30px;padding:4px;object-fit:contain;border-radius:8px;background:linear-gradient(145deg,#ffffff,#eaf4fa);box-shadow:0 2px 8px rgba(11,50,101,.10)}
+.contact-call-button{display:inline-flex;align-items:center;gap:10px}
+.contact-call-button img{width:24px;height:24px;object-fit:contain;padding:2px;border-radius:6px;background:#fff}
+@media(max-width:640px){.contact-method-icon{width:28px;height:28px;flex-basis:28px}}
