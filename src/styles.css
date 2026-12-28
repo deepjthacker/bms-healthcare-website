@@ -447,3 +447,77 @@ footer{background:#071c33}
   .product-carton-stage .product-pack-meta b{font-size:7px}
   .product-carton-stage .product-pack-meta small{font-size:5.5px}
 }
+
+
+/* Transparent 03 carton artwork: larger product stage with a dedicated badge rail */
+.product-visuals .product-carton-stage{
+  height:224px;
+  padding:10px 88px 25px 12px;
+  justify-content:center;
+  background:linear-gradient(145deg,#ffffff 0%,var(--tint) 100%);
+}
+.product-carton-stage>img{
+  width:100%;
+  height:188px;
+  object-fit:contain;
+  object-position:center;
+  filter:drop-shadow(0 10px 10px #17395118);
+}
+.product-carton-stage .product-pack-meta{
+  top:10px;
+  right:10px;
+  width:60px;
+  height:60px;
+  min-width:60px;
+  max-width:60px;
+  padding:3px;
+  gap:2px;
+}
+.product-carton-stage .product-focus-art{
+  right:10px;
+  bottom:34px;
+  width:60px;
+  height:60px;
+  padding:4px;
+}
+.product-carton-stage .product-pack-icon{
+  width:27px;
+  height:27px;
+  flex-basis:27px;
+}
+.product-carton-stage .product-pack-meta b{font-size:8px}
+.product-carton-stage .product-pack-meta small{font-size:6px}
+@media(max-width:640px){
+  .product-visuals .product-carton-stage{
+    height:204px;
+    padding:8px 70px 24px 8px;
+  }
+  .product-carton-stage>img{height:170px}
+  .product-carton-stage .product-pack-meta,
+  .product-carton-stage .product-focus-art{
+    width:50px;
+    height:50px;
+    border-radius:9px;
+  }
+  .product-carton-stage .product-pack-meta{
+    min-width:50px;
+    max-width:50px;
+    top:8px;
+    right:8px;
+    padding:2px;
+    gap:1px;
+  }
+  .product-carton-stage .product-focus-art{
+    right:8px;
+    bottom:31px;
+    padding:3px;
+  }
+  .product-carton-stage .product-pack-icon{
+    width:21px;
+    height:21px;
+    flex-basis:21px;
+    padding:1px;
+  }
+  .product-carton-stage .product-pack-meta b{font-size:7px}
+  .product-carton-stage .product-pack-meta small{font-size:5.5px}
+}
