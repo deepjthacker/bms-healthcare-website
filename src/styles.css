@@ -653,3 +653,41 @@ footer{background:#071c33}
   }
   .product-carton-stage .product-focus-art{bottom:31px;}
 }
+
+
+/* Ensure dosage-form artwork remains visible in compact mobile product badges */
+.product-carton-stage .product-pack-meta .product-pack-icon{
+  display:grid;
+  place-items:center;
+  flex:0 0 27px;
+  width:27px;
+  height:27px;
+  min-width:27px;
+  min-height:27px;
+  padding:2px;
+  overflow:visible;
+  background:#fff;
+}
+.product-carton-stage .product-pack-meta .product-pack-icon img{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:0;
+  min-height:0;
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  padding:0!important;
+  margin:0;
+}
+@media(max-width:640px){
+  .product-carton-stage .product-pack-meta .product-pack-icon{
+    flex-basis:25px;
+    width:25px;
+    height:25px;
+    min-width:25px;
+    min-height:25px;
+  }
+}
