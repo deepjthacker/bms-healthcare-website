@@ -12,15 +12,15 @@ import locationIcon from '../Graphics/location logo.png';
 import painMuscleLogo from '../Graphics/Pain & Muscle Relief logo.png';
 import gastroCareLogo from '../Graphics/Gastro Care logo.png';
 import antiInfectiveLogo from '../Graphics/Anti-Infective logo.png';
-import assistMrCarton from '../Graphics/ASSIST MR 02.png';
+import assistMrCarton from '../Graphics/ASSIST MR 03.png';
 import assistMrStrip from '../Graphics/ASSIST MR TAB.png';
-import assistSpCarton from '../Graphics/ASSIST SP 02.png';
+import assistSpCarton from '../Graphics/ASSIST SP 03.png';
 import assistSpStrip from '../Graphics/ASSIST SP TAB.png';
-import rabeon20Carton from '../Graphics/RABEON 20 02.png';
+import rabeon20Carton from '../Graphics/RABEON 20 03.png';
 import rabeon20Strip from '../Graphics/RABEON 20 TAB.png';
-import rabeonDsrCarton from '../Graphics/RABEON DSR 02.png';
+import rabeonDsrCarton from '../Graphics/RABEON DSR 03.png';
 import rabeonDsrStrip from '../Graphics/RABEON DSR CAP.png';
-import moxnetCarton from '../Graphics/MOXNET CV 625 02.png';
+import moxnetCarton from '../Graphics/MOXNET CV 625 03.png';
 import moxnetStrip from '../Graphics/MOXNET CV 625 TAB.png';
 const products=[
 {name:'ASSIST MR',form:'Tablet',composition:'Aceclofenac 100 mg + Chlorzoxazone 250 mg + Paracetamol 325 mg',category:'Pain & Muscle Relief',tone:'violet',carton:assistMrCarton,strip:assistMrStrip},
