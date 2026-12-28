@@ -521,3 +521,24 @@ footer{background:#071c33}
   .product-carton-stage .product-pack-meta b{font-size:7px}
   .product-carton-stage .product-pack-meta small{font-size:5.5px}
 }
+
+
+/* Give the carton its own framed tile, distinct from both square identity badges */
+.product-carton-stage>img{
+  box-sizing:border-box;
+  width:calc(100% - 8px);
+  height:180px;
+  padding:8px;
+  border:1px solid #d7e1eb;
+  border-radius:12px;
+  background:linear-gradient(155deg,#ffffff 0%,#f7fafd 100%);
+  box-shadow:0 5px 14px rgba(11,50,101,.08),inset 0 1px 0 rgba(255,255,255,.95);
+  filter:drop-shadow(0 2px 3px rgba(16,45,63,.06));
+}
+@media(max-width:640px){
+  .product-carton-stage>img{
+    height:164px;
+    padding:6px;
+    border-radius:10px;
+  }
+}
