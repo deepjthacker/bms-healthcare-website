@@ -742,3 +742,17 @@ footer{background:#071c33}
   border-radius:0!important;
   box-shadow:none!important;
 }
+
+
+/* Match the product-carton tile border to the therapeutic gradient badge */
+.product-visuals .product-carton-stage{
+  border:1px solid #b9d3e2!important;
+  border-radius:12px!important;
+  box-shadow:0 4px 12px rgba(11,50,101,.10),inset 0 1px 0 rgba(255,255,255,.55)!important;
+  overflow:hidden;
+}
+.product-carton-stage>img{
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
