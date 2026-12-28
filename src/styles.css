@@ -182,3 +182,108 @@ footer{background:#05172f}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+
+
+/* BMS visual refresh: brighter editorial landing page and transparent logo treatment */
+:root{--navy:#103456;--ink:#17324d;--blue:#126d91;--cyan:#38b8c5;--pearl:#f4f8f9}
+html{scroll-padding-top:100px}
+body{color:#18344f;background:#fff}
+.header{height:82px;background:#fffffff2;border-bottom:1px solid #e6eef2;box-shadow:0 8px 28px #102f4a0b}
+.brandlogo{width:66px;height:66px;max-width:none;max-height:none;object-fit:contain;object-position:center;display:block}
+.hero{color:#18344f;background:linear-gradient(115deg,#f7fafb 0%,#eef5f6 56%,#e7f1f3 100%);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 0 0 53%;background:linear-gradient(145deg,#e8f0f2,#dce9ed);clip-path:polygon(14% 0,100% 0,100% 100%,0 100%);pointer-events:none}
+.hero:after{opacity:.22;background-image:radial-gradient(#2e8095 0.75px,transparent .75px);mask-image:linear-gradient(90deg,transparent 15%,#000)}
+.herogrid{min-height:640px;padding-top:44px;padding-bottom:44px}
+.herogrid>div:first-child{position:relative;z-index:1}
+.hero .eyebrow.light{color:#16728c}
+.hero h1{color:#153451;max-width:660px;font-size:clamp(43px,5.3vw,68px);line-height:1.04}
+.hero h1 em{color:#0d8597}
+.hero p{color:#526b7c;max-width:500px;font-size:15px;line-height:1.85}
+.hero .simplelink{color:#13516d}
+.hero .proof{border-top-color:#bacbd2}
+.hero .proof b{color:#1c3b56}
+.hero .proof small{color:#6e8290}
+.hero .white{background:#0b3c64;color:#fff;border-radius:6px;box-shadow:0 12px 24px #0b3c6420}
+.hero .white:hover{background:#0b5279}
+.heroart{height:500px;min-height:500px;border-radius:22px 22px 118px 22px;background:radial-gradient(ellipse at 50% 45%,#ffffffba 0%,#f1f6f7b0 56%,transparent 72%);overflow:visible}
+.heroart .ring{border-color:#91bac641}
+.heroart .r2{border-color:#91bac65c}
+.hero-products{height:430px;max-width:480px;margin:auto}
+.hero-box{max-height:335px;filter:drop-shadow(0 24px 19px #1739512e)}
+.hero-box-one{left:4%}
+.hero-box-two{left:30%}
+.hero-box-three{right:0}
+.heroart .float{border:1px solid #dce8ec;box-shadow:0 14px 34px #17395116}
+.heroart .f1{right:-12px}
+.heroart .f2{left:-12px}
+.trust{background:#fff;border-bottom:1px solid #e8eef1}
+.trustgrid{padding-top:26px;padding-bottom:26px}
+.trustgrid span{min-height:48px;padding:2px 14px;border-left:1px solid #e5edf0}
+.trustgrid span:first-child{border-left:0}
+.trustgrid svg{color:#1487a0}
+.section{padding-top:96px;padding-bottom:96px}
+.section h2,.innovation h2,.faq h2,.contact h2{font-size:clamp(32px,3.5vw,46px)}
+#about{background:#fff}
+#about .twocol{align-items:start}
+#about .copy{padding:22px 24px;border-left:2px solid #66bec9;background:#f6f9fa}
+#about .copy p{margin-top:0}
+#about .copy p:last-of-type{margin-bottom:12px}
+.portfolio{background:#f1f5f7;border-top:1px solid #e6edf0;border-bottom:1px solid #e6edf0}
+.portfolio .muted{max-width:800px}
+.product{border:1px solid #e0e9ed;border-radius:10px;min-height:405px;padding:20px 22px 18px;box-shadow:0 10px 24px #1739510a}
+.product:hover{transform:translateY(-5px);box-shadow:0 20px 38px #17395118}
+.product:before{height:5px}
+.product-visuals{gap:10px}
+.product-visuals figure{border:1px solid #e6edf0;border-radius:8px;background:linear-gradient(145deg,#fbfcfd,#f0f5f6);padding:12px}
+.product-visuals img{transition:transform .25s ease}
+.product:hover .product-visuals img{transform:translateY(-3px)}
+.product h3{font-size:24px;margin-top:16px}
+.filters button.selected{box-shadow:0 7px 15px #0b326522}
+.innovation{background:radial-gradient(ellipse at 22% 48%,#155480 0%,transparent 43%),linear-gradient(120deg,#09284c,#0a355e 65%,#0d4b62);padding-top:100px;padding-bottom:100px}
+.blistervisual{border-radius:18px;min-height:420px}
+.education{background:#fff}
+.education .video{border:1px solid #dce8ed;border-radius:14px;box-shadow:0 20px 50px #17395112}
+.education .screen{border-radius:8px;background:linear-gradient(145deg,#0b355a,#0c7083)}
+.faq{background:#0c2746}
+.contact{background:linear-gradient(118deg,#0d4167,#0e7182)}
+.contactcard{padding:30px 32px;border-radius:12px}
+footer{background:#071c33}
+.foot{display:grid;grid-template-columns:88px minmax(180px,1fr);align-items:center;gap:12px 28px;padding-top:32px;padding-bottom:28px}
+.foot .brand{width:76px;height:76px;display:grid;place-items:center;background:transparent;border:0;padding:0}
+.foot .brandlogo{width:72px;height:72px;max-width:none;max-height:none;object-fit:contain;display:block;opacity:1;filter:drop-shadow(0 2px 8px #0002);background:transparent;border:0;border-radius:0;padding:0}
+.foot>p{margin:0;color:#d9e5eb;font-size:13px}
+.foot>div{grid-column:1/-1;display:flex;gap:10px 24px;flex-wrap:wrap;padding:16px 0 5px;border-top:1px solid #ffffff1d}
+.foot>div a{color:#c4d3dc;transition:color .2s ease}
+.foot>div a:hover{color:#5bd0d7}
+.legal{border-top:1px solid #ffffff1d;color:#a9bbc7;padding-top:18px;padding-bottom:22px}
+@media(max-width:850px){
+ .hero:before{inset:0 0 0 45%;opacity:.65}
+ .herogrid{min-height:570px;grid-template-columns:1fr .85fr}
+ .heroart{min-height:410px;height:410px;border-radius:18px 18px 90px 18px}
+ .hero-products{height:360px}
+ .hero-box{max-height:285px}
+ .trustgrid span{border-left:0;padding:2px 4px}
+ .section{padding-top:78px;padding-bottom:78px}
+}
+@media(max-width:640px){
+ .header{height:72px}
+ .brandlogo{width:56px;height:56px}
+ .hero:before{inset:48% 0 0;clip-path:none;opacity:.85}
+ .herogrid{grid-template-columns:1fr;min-height:0;padding-top:48px;padding-bottom:14px;gap:4px}
+ .hero h1{font-size:clamp(40px,11vw,55px);max-width:560px;margin:20px 0}
+ .heroart{height:340px;min-height:340px;margin-top:0;border-radius:18px 18px 76px 18px}
+ .hero-products{height:318px}
+ .hero-box{max-height:250px}
+ .heroart .f1{right:0;top:8px}
+ .heroart .f2{left:0;bottom:10px}
+ .proof{margin-top:30px}
+ .trustgrid{padding-top:21px;padding-bottom:21px}
+ #about .copy{padding:19px;border-left-width:3px}
+ .foot{grid-template-columns:68px 1fr;gap:10px 16px}
+ .foot .brand,.foot .brandlogo{width:60px;height:60px}
+ .foot>div{gap:12px 18px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .product,.product-visuals img,.btn,.navcta{transition:none}
+}
