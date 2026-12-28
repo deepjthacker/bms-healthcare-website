@@ -727,3 +727,18 @@ footer{background:#071c33}
     min-height:30px;
   }
 }
+
+
+/* Restore the therapeutic badge's gradient square; keep only the artwork background transparent */
+.product-carton-stage .product-focus-art{
+  background:linear-gradient(145deg,#edf6fb 0%,#dcebf5 48%,#c8e4ee 100%)!important;
+  border:1px solid color-mix(in srgb,var(--tone) 34%,#dcebf5)!important;
+  box-shadow:0 4px 11px rgba(11,50,101,.12),inset 0 1px 0 rgba(255,255,255,.55)!important;
+  border-radius:10px!important;
+}
+.product-carton-stage .product-focus-art img{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
