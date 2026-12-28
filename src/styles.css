@@ -377,3 +377,26 @@ footer{background:#071c33}
 .product-focus-art{position:absolute;right:10px;bottom:31px;width:76px;height:76px;box-sizing:border-box;display:grid;place-items:center;padding:8px;border:1px solid color-mix(in srgb,var(--tone) 44%,white);border-radius:10px;background:linear-gradient(155deg,#ffffff 0%,var(--tint) 100%);box-shadow:0 5px 13px #1739511c,inset 0 1px 0 #fff}
 .product-focus-art img{width:100%;height:100%;padding:5px;object-fit:contain;display:block;border:1px solid color-mix(in srgb,var(--tone) 30%,#ffffff);border-radius:8px;background:#fff;filter:saturate(1.12) contrast(1.04)}
 @media(max-width:640px){.product-focus-art{right:8px;bottom:29px;width:62px;height:62px;box-sizing:border-box;padding:6px;border-radius:9px}.product-focus-art img{padding:3px;border-radius:7px}}
+
+
+/* Correct therapeutic category badge only — preserve tablet / 10×10 badge */
+.product-focus-art{
+  width:54px;
+  height:54px;
+  right:12px;
+  bottom:34px;
+  padding:5px;
+}
+.product-focus-art img{
+  padding:3px;
+}
+@media(max-width:640px){
+  .product-focus-art{
+    width:46px;
+    height:46px;
+    right:10px;
+    bottom:31px;
+    padding:4px;
+  }
+  .product-focus-art img{padding:2px}
+}
